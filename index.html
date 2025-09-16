@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Budgeting App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Budgeting App</h2>
+    <input type="text" id="expenseName" placeholder="Expense Name" />
+    <input type="number" id="expenseAmount" placeholder="Amount" />
+    <button onclick="addExpense()">Add Expense</button>
+
+    <div id="expensesList"></div>
+    <div class="total" id="totalAmount">Total: $0</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
